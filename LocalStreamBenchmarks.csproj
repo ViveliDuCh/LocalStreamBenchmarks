@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <PropertyGroup>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Optimize>true</Optimize>
+    <Configuration>Release</Configuration>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+    <!--<ItemGroup>
+        <Compile Include="lib\SuggestedStringStream.cs" />
+    </ItemGroup>-->
+
+  <ItemGroup>
+    <PackageReference Include="BenchmarkDotNet" Version="0.15.8" />
+    <PackageReference Include="BenchmarkDotNet.Diagnostics.Windows" Version="0.15.8" />
+    <PackageReference Include="CommunityToolkit.HighPerformance" Version="8.4.0" />
+    <PackageReference Include="Nerdbank.Streams" Version="2.13.16" />
+    <!--ProjectReference Include="..\dev-repos\runtime\src\libraries\System.IO.StreamExtensions\src\System.IO.StreamExtensions.csproj" /-->
+    <Reference Include="System.IO.StreamExtensions">
+        <HintPath>lib\System.IO.StreamExtensions.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
